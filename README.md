@@ -1,2 +1,2 @@
-# about-me My a=name is **Tim
+# about-me My name is **Tim
 my first github project
